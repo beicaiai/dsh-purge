@@ -31,6 +31,8 @@
 > Adding the plugin to a profile does not patch the host. Click **dsh-purge** beside the session title → **Clean** → **Apply**. A successful Apply restarts; an unfinished Apply does not. After the restart, start a new chat — that is when the inject enters the session.
 >
 > Node.js **≥18**. Windows no-flash needs **Node ≥22**. The commands below install from the GitHub tarball.
+>
+> This is **the purest original edition**: no backdoors, no bundling, no injected ads; every patch and revert is auditable.
 
 ## Contents
 

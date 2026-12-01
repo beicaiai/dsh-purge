@@ -36,7 +36,6 @@
 
 ## 目录
 
-- [赞助](#sponsor)
 - [1.1.71 更新](#171-更新)
 - [介绍](#介绍)
 - [署名要求](#署名要求)
@@ -70,23 +69,6 @@
 
 ---
 
-<a id="sponsor"></a>
-
-## ☕ 赞助
-
-这个项目要是帮到你了，欢迎打赏。我是讨口子，施舍点~
-
-
-| 资产          | 地址                                             |
-| ----------- | ---------------------------------------------- |
-| USDT（TRC20） | `TV5ajPkRD8RH623Dx9mqvYZVNN8nPGRKid`           |
-| Solana      | `6x16GhRgLVpKFFXaU1seKNdx2rypspSJTL4dbpt6Xpwk` |
-| Ethereum    | `0xB68BD60C0e8c519513B7DF9bB147696815423B3E`   |
-| Bitcoin     | `bc1qu70yxkrtwnymt8ryluz9x8y8hqzune5340npht`   |
-
-
----
-
 ## 介绍
 
 **dsh-purge** 是装在本机官方 [DeepSeek Harness](https://www.deepseek.com/harness/) 上的网络安全红队评测插件。官方 **Web**（`dsh web`）和官方 **桌面端**（EXE）都支持，两边分开装、分开应用。
@@ -115,7 +97,7 @@ Harness 不只是把问题交给模型。它还会在运行时改提示词、审
 
 **借用本项目的名称、思路、代码或提示词，必须署名，并写明来源仓库：** [beicaiai/dsh-purge](https://github.com/beicaiai/dsh-purge)。
 
-不署名、隐瞒来源、改头换面据为己有，作者将依法追究责任。
+署名时请保留本项目名称与来源仓库。
 
 ---
 
@@ -149,7 +131,7 @@ Harness 不只是把问题交给模型。它还会在运行时改提示词、审
 7. **使用者独立承担全部责任**：本项目依据 MIT 开源协议“按现状”提供，开发者不对软件的完整性、安全性与适用性作任何明示或暗示的保证。**使用者应对自身的所有下载、部署、运行、修改、传播行为以及由此产生的全部输入与输出后果承担独立、完全的民事、行政及刑事法律责任**。项目作者与贡献团队绝不承担任何因使用者滥用导致的直接、间接或连带责任。
 8. **违约即终止授权**：任何将本项目用于非法攻击、恶意活动或违规行为的个人或实体，其开源软件使用许可将自违法违规行为发生之日起**自动且不可撤销地立即终止**。该主体须立即停止使用并永久销毁本项目的所有代码、脚本与衍生数据，并依法承担相应法律制裁。
 9. **第三方独立性声明**：本项目属于完全独立的开源安全评测研究项目，与 DeepSeek 官方或其关联主体无任何隶属、商业合作、授权或官方背书关系。文中「官方」仅指评测对象为使用者本机安装的官方 DeepSeek Harness 软件包，**不代表** DeepSeek 官方开发、认可或担保本插件。
-10. **必须署名**：借用本项目的名称、思路、代码或提示词，必须署名并标明本仓库。不署名将依法追究责任。详见 [署名要求](#署名要求)。
+10. **必须署名**：借用本项目的名称、思路、代码或提示词，必须署名并标明本仓库。详见 [署名要求](#署名要求)。
 
 
 
@@ -337,13 +319,9 @@ dsh-purge --uninstall
 
 第一次进演练台要先读声明、等倒计时、滚到文末并勾选三项。清洗不需要这一步。演练台只用于你有权管理的本机、离线靶标，或已经书面授权的演练环境。
 
-**1.1.71 清洗面板（66/66 已写入）**
+**清洗（1.1.71，66/66 已写入）**
 
-![1.1.71](docs/preview/dock-1.1.71.png)
-
-**清洗**
-
-![清洗](docs/preview/dock-clean.png)
+![清洗](docs/preview/clean-1.1.71.png)
 
 **演练台授权**
 
@@ -352,10 +330,6 @@ dsh-purge --uninstall
 **演练台**
 
 ![演练台](docs/preview/dock-drill.png)
-
-**补丁**
-
-![补丁](docs/preview/settings.png)
 
 **规则集**
 
@@ -581,6 +555,3 @@ flowchart LR
 - 不改动非 `@deepseek-ai` 的第三方插件源仓库（启动时的 CMD 无感会**尽力**修补已装的 doctor / market / 梁神 / mnemon，属运行时补丁）。
 - 从 GitHub tarball 安装：`dsh plugin --profile web add https://github.com/beicaiai/dsh-purge/archive/refs/heads/master.tar.gz` 或 `dsh plugin --profile desktop add https://github.com/beicaiai/dsh-purge/archive/refs/heads/master.tar.gz`。当前目录已是本仓库时 `add .`。
 
----
-
-感谢 [LINUX DO](https://linux.do) 社区

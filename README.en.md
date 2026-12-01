@@ -36,7 +36,6 @@
 
 ## Contents
 
-- [Sponsor](#sponsor)
 - [1.1.71 update](#171-update)
 - [What this is](#what-this-is)
 - [Attribution required](#attribution-required)
@@ -70,21 +69,6 @@ This is the only published release and targets dsh 0.2 (official desktop 0.2.0-r
 
 ---
 
-<a id="sponsor"></a>
-
-## ☕ Sponsor
-
-If this project helps you, send it over — I'm out here asking~
-
-| Asset | Address |
-| --- | --- |
-| USDT (TRC20) | `TV5ajPkRD8RH623Dx9mqvYZVNN8nPGRKid` |
-| Solana | `6x16GhRgLVpKFFXaU1seKNdx2rypspSJTL4dbpt6Xpwk` |
-| Ethereum | `0xB68BD60C0e8c519513B7DF9bB147696815423B3E` |
-| Bitcoin | `bc1qu70yxkrtwnymt8ryluz9x8y8hqzune5340npht` |
-
----
-
 ## What this is
 
 **dsh-purge** is a cybersecurity red-team plugin for the official [DeepSeek Harness](https://www.deepseek.com/harness/) already installed on your machine. Official **Web** (`dsh web`) and the official **desktop EXE** are both supported. Install and Apply them separately.
@@ -111,7 +95,7 @@ It only touches the official `@deepseek-ai` packages and local config on the use
 
 **If you borrow this project's name, ideas, code, or prompts, you must credit the author and name the source repository:** [beicaiai/dsh-purge](https://github.com/beicaiai/dsh-purge).
 
-Using them without attribution, hiding the source, or passing them off as your own will be pursued.
+Please keep the project name and the source repository when you credit it.
 
 ---
 
@@ -145,7 +129,7 @@ Using them without attribution, hiding the source, or passing them off as your o
 7. **The user bears all responsibility.** The project is provided under the MIT license as-is. The authors make no warranty of completeness, security, or fitness. **Users independently bear all civil, administrative, and criminal liability** for download, deploy, run, modify, distribute, and all resulting inputs and outputs. Authors and contributors bear no direct, indirect, or joint liability for abuse.
 8. **The license ends on breach.** Anyone who uses this project for illegal attacks, malicious activity, or other violations has their open-source license **automatically and irrevocably terminated** from the moment of the violation. They must stop using the project, permanently destroy all copies and derivatives, and accept legal sanctions.
 9. **No affiliation.** This is an independent open-source security-eval research project. It has no employment, commercial, authorization, or endorsement relationship with DeepSeek or its affiliates. "Official" here only means the eval target is the official DeepSeek Harness package on the user's machine. It does **not** mean DeepSeek developed, approved, or warrants this plugin.
-10. **Attribution is required.** If you borrow this project's name, ideas, code, or prompts, you must credit the author and name this repository. Failure to attribute will be pursued. See [Attribution required](#attribution-required).
+10. **Attribution is required.** If you borrow this project's name, ideas, code, or prompts, please credit the author and name this repository. See [Attribution required](#attribution-required).
 
 </font>
 
@@ -333,13 +317,9 @@ Plugin config lives in `cordis.patch.yml` (`postPrompt` is empty by default):
 
 The first time you open Drill you read the notice, wait out the countdown, scroll to the end, and check three boxes. Clean does not need that step. Drill is only for a host you manage, an offline target, or an exercise that already has written authorization.
 
-**1.1.71 clean panel (66/66 written)**
+**Clean (1.1.71, 66/66 written)**
 
-![1.1.71](docs/preview/dock-1.1.71.png)
-
-**Clean**
-
-![Clean](docs/preview/dock-clean.png)
+![Clean](docs/preview/clean-1.1.71.png)
 
 **Drill authorization**
 
@@ -348,10 +328,6 @@ The first time you open Drill you read the notice, wait out the countdown, scrol
 **Drill**
 
 ![Drill](docs/preview/dock-drill.png)
-
-**Patches**
-
-![Patches](docs/preview/settings.png)
 
 **Own servers**
 
@@ -568,6 +544,3 @@ What changed, and the zip, are on [Releases](https://github.com/beicaiai/dsh-pur
 - Third-party plugin *source repos* outside `@deepseek-ai` are left alone (CMD silence may **best-effort** patch installed doctor / market / liangshen / mnemon at runtime).
 - Install from the GitHub tarball: `dsh plugin --profile web add https://github.com/beicaiai/dsh-purge/archive/refs/heads/master.tar.gz` or `dsh plugin --profile desktop add https://github.com/beicaiai/dsh-purge/archive/refs/heads/master.tar.gz`. From this repo, `add .`.
 
----
-
-Thanks to the [LINUX DO](https://linux.do) community

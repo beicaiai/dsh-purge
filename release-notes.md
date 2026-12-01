@@ -3,7 +3,7 @@
 ## 中文
 
 - 版本 **1.1.71**。
-- 仓库迁移至 `beicaiai/dsh-purge`，作者更新为贝才；历史版本标签不再保留，只发布本版。
+- 仓库地址 `beicaiai/dsh-purge`；本版是唯一发布版本，署名「全网最纯净的原版」，历史版本标签不再保留。
 - 修复 1.1.70 的 `??` 混 `||`：插件启用时 `failed to import`（桌面 / Web 同一入口）。
 - #86 只改 UI 队列 steer → followup；公共 `steer()` 收回 next-step，代理间 `send_message` 仍下一步插入。
 - `installed-rev` 跨版本不再沿用旧 `apply:x.y.z`。#88 按现行 `renderedPrompt` / 旧 `system` 锚点打中的那条落标记。
@@ -12,7 +12,7 @@
 ## English
 
 - **1.1.71**.
-- Repository moved to `beicaiai/dsh-purge`; author is now 贝才. Historical tags are not retained; this is the only published release.
+- Repository: `beicaiai/dsh-purge`; this is the only published release, credited to "the purest original edition". Historical tags are not retained.
 - Fix 1.1.70 `??` mixed with `||`: enable failed to import on desktop and web.
 - #86 keeps UI queue steer → followup. Public `steer()` is next-step again so `send_message` inserts at the next step.
 - Stale `apply:x.y.z` in `installed-rev` refreshes across versions. #88 marks the host anchor that actually exists (`renderedPrompt` or `system`).
